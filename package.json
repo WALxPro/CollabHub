@@ -1,0 +1,6 @@
+{
+  "name": "CollabHub",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.34.4",
+  "private": true
+}
