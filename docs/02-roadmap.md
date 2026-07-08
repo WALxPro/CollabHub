@@ -35,7 +35,7 @@ Set up a production-ready monorepo foundation.
 
 ---
 
-## Sprint 0.2 - Frontend Foundation ⏳
+## Sprint 0.2 - Frontend Foundation 🚧
 
 **Goal**
 
@@ -43,17 +43,23 @@ Create and configure the Next.js frontend application.
 
 **Status**
 
-⏳ Planned
+🚧 In Progress
 
 **Deliverables**
 
-* [ ] Next.js Setup
-* [ ] TypeScript Configuration
-* [ ] ESLint Configuration
+* [x] Next.js Setup
+* [x] TypeScript Configuration
+* [x] ESLint Configuration
+* [x] Tailwind CSS Configuration
+* [x] App Router Configuration
 * [ ] Project Structure
 * [ ] Development Server Verification
 
----
+**Exit Criteria**
+
+* Next.js application created inside monorepo.
+* Frontend configuration verified.
+* Development server running successfully.
 
 ## Sprint 0.3 - Backend Foundation ⏳
 
